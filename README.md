@@ -1,166 +1,138 @@
-Aarav Foods | Financial Analysis & Expansion Feasibility Capstone
 
-A Business Analytics capstone project focused on evaluating Aarav Foods’ financial performance, benchmarking it against industry peers, and assessing the feasibility of a proposed business expansion.
+# Aarav Foods | Business Performance & Expansion Feasibility
 
-⸻
+**Business Analytics | Financial Benchmarking | Business Intelligence**
 
-1. Project Overview
+## Project Overview
 
-This project analyses the financial position and business performance of Aarav Foods through peer benchmarking, financial ratio analysis and expansion feasibility assessment.
+This project evaluates the financial performance, operational efficiency and expansion feasibility of Aarav Foods through financial analysis, competitive benchmarking and interactive business intelligence reporting.
 
-The objective is to evaluate the company’s profitability, capital efficiency, working-capital management and financial structure, while identifying potential risks and opportunities associated with its proposed expansion.
+The analysis examines a proposed ₹100 crore expansion, requiring ₹60 crore in external financing, to assess financial sustainability, potential business risks and strategic growth opportunities.
 
-The project combines Excel-based financial analysis with interactive Power BI visualisation to translate financial data into actionable business insights and support management decision-making.
+## Business Problem
 
-2. Business Problem
+Aarav Foods needs to determine whether its current financial position and operational performance can support the proposed expansion while maintaining sustainable profitability and capital efficiency.
 
-Aarav Foods needs to evaluate its financial performance relative to competing companies and determine whether its financial position can support the proposed expansion.
+The analysis addresses the following business questions:
 
-The analysis focuses on answering the following questions:
+- How does Aarav Foods perform relative to its industry peers?
+- Is the company generating sustainable operating profitability?
+- How efficiently is working capital being managed?
+- Is debt or equity financing more suitable under different return scenarios?
+- Does the proposed expansion meet management's investment threshold?
 
-* How does Aarav Foods perform compared with its industry peers?
-* Is the company generating sustainable operating profitability?
-* How efficiently is capital being utilised?
-* Is working capital being managed effectively?
-* What financial risks could affect the proposed expansion?
-* What should management monitor before and during implementation?
+## Tools & Technologies
 
-3. Project Objectives
+| Tool | Application |
+|---|---|
+| Microsoft Excel | Financial analysis, data preparation, ratio calculations and scenario modelling |
+| Microsoft Power BI | Interactive dashboards, KPI reporting and comparative visualisation |
+| GitHub | Project documentation and deliverable management |
 
-1. Conduct financial benchmarking across five companies.
-2. Evaluate profitability, liquidity-related working-capital efficiency and capital utilisation.
-3. Compare ROE and ROCE to understand differences in shareholder returns and capital efficiency.
-4. Assess the quality of reported profits by examining non-operating income.
-5. Evaluate the financial implications and feasibility of the proposed expansion.
-6. Present findings through an interactive Power BI dashboard.
-7. Develop a data-backed recommendation for management.
+## Analytical Framework
 
-4. Tools & Technologies
+The project benchmarks five companies:
 
-Tool	Purpose
-Microsoft Excel	Financial analysis, calculations and peer benchmarking
-Microsoft Power BI	Interactive dashboards and financial visualisation
-GitHub	Project documentation, version tracking and deliverable management
+- Aarav Foods
+- Kaveri Snacks
+- Ruchi Dairy
+- Sundar Beverages
+- Nirmal Agro
 
-5. Financial Metrics Analysed
+The analysis focuses on four key areas:
 
-The project uses key financial indicators to assess company performance.
+- Profitability and earnings quality
+- Working capital and cash conversion efficiency
+- Capital utilisation and financing alternatives
+- Expansion feasibility and sensitivity analysis
 
-Metric	What it measures
-Operating Profit Margin	Profitability generated from core operations
-Net Profit Margin	Profit remaining after expenses and taxes
-ROCE	Efficiency of capital employed in generating returns
-ROE	Returns generated on shareholders’ equity
-Cash Conversion Cycle (CCC)	Efficiency of working-capital conversion
-Non-operating Share of PBT	Contribution of non-operating income to profit before tax
+## Key Performance Indicators
 
-These metrics provide a combined view of profitability, capital efficiency and earnings quality.
+| Metric | Aarav Foods |
+|---|---:|
+| Operating Profit Margin | 6.7% |
+| Net Profit Margin | 4.1% |
+| Cash Conversion Cycle | 43 days |
+| Return on Capital Employed | 14.63% |
+| Return on Equity | 13.61% |
 
-6. Key Financial Insights
+## Key Business Insights
 
-One of the important findings from the peer comparison concerns Ruchi Dairy.
+### Earnings Quality
 
-* ROE: 17.08%
-* ROCE: 6.00%
-* Non-operating share of PBT: 78.0%
+Ruchi Dairy reports an ROE of 17.08%, despite a significantly lower ROCE of 6.00%. Furthermore, 78% of its profit before tax is associated with non-operating income.
 
-Although Ruchi Dairy reports a relatively high ROE, its significantly lower ROCE and substantial dependence on non-operating income suggest that shareholder returns should not be interpreted in isolation.
+This highlights the importance of evaluating the sustainability and sources of reported profits rather than relying on individual financial ratios.
 
-This highlights the importance of examining the source and sustainability of profits rather than relying on a single financial ratio.
+### Working Capital Efficiency
 
-The analysis also uses peer benchmarking to understand Aarav Foods’ relative financial position and identify areas requiring management attention.
+Aarav Foods records a cash conversion cycle of 43 days, ranking fourth among the five companies analysed.
 
-7. Power BI Dashboard
+A supply-chain financing scenario extending payable days by 15 days reduces the modelled cash conversion cycle to 28 days, indicating an opportunity to improve working capital efficiency.
 
-The Power BI report contains two pages designed to make financial performance easier to explore and compare.
+### Capital Efficiency
 
-Page 1: Financial Performance Overview
+Aarav Foods generates a ROCE of 14.63%, exceeding the assumed borrowing cost of 10%.
 
-Includes:
+However, its performance remains below stronger industry peers, indicating opportunities to improve capital utilisation.
 
-* Operating Profit Margin KPI card
-* ROCE KPI card
-* ROE KPI card
-* Cash Conversion Cycle KPI card
-* Company slicer for interactive company selection
+## Expansion Feasibility & Scenario Analysis
 
-Page 2: Peer Comparison & Profitability Analysis
+The proposed ₹100 crore expansion was evaluated against a three-year benefit-to-investment target of 5×.
 
-Includes:
+| Metric | Base Case | Downside Scenario |
+|---|---:|---:|
+| Total Investment | ₹100 Cr | ₹130 Cr |
+| Annual Benefit | ₹190 Cr | ₹133 Cr |
+| Three-Year Benefit | ₹570 Cr | ₹399 Cr |
+| Benefit-to-Investment Ratio | 5.70× | 3.07× |
+| Meets Investment Threshold | Yes | No |
 
-* Net Profit Margin comparison
-* ROE versus ROCE comparison
-* Non-operating share of profit comparison
+The downside scenario assumes a 30% increase in investment costs and a 30% reduction in expected benefits.
 
-The dashboard helps users move from individual financial indicators to broader peer-level insights.
+While the base case meets management's investment threshold, the downside scenario demonstrates substantial sensitivity to cost overruns and weaker operating benefits.
 
-It also provides a monitoring framework using operating margin, CCC, ROCE and ROE to support periodic management reviews during the proposed expansion.
+## Power BI Dashboard
 
-8. Business Recommendation & Execution
+### Page 1 — Financial Performance Overview
 
-The project connects financial benchmarking with the proposed expansion decision.
+- Operating Profit Margin
+- Return on Capital Employed
+- Return on Equity
+- Cash Conversion Cycle
+- Interactive company-level filtering
 
-Rather than evaluating expansion purely through a growth perspective, the analysis considers financial sustainability, operating profitability, capital efficiency and working-capital requirements.
+### Page 2 — Peer Comparison & Profitability Analysis
 
-The dashboard provides measurable indicators that management can revisit at different stages of implementation.
+- Net Profit Margin comparison
+- ROE versus ROCE benchmarking
+- Non-operating income contribution
+- Comparative business performance visualisation
 
-These include:
+The dashboard enables users to explore financial indicators, identify performance variations and evaluate business efficiency across the peer group.
 
-* Operating margin to monitor core business profitability.
-* CCC to monitor working-capital efficiency.
-* ROCE to evaluate returns on invested capital.
-* ROE to track shareholder returns.
+## Strategic Recommendations
 
-This approach supports a more structured and measurable decision-making process.
+- Adopt a phased expansion approach with measurable performance milestones.
+- Improve working capital efficiency through inventory and payment-cycle optimisation.
+- Evaluate financing alternatives against borrowing costs, expected returns and cash-flow risks.
+- Monitor operating profitability and capital efficiency throughout implementation.
+- Validate projected operating benefits before committing additional capital.
 
-9. Team Contributions
+## Project Deliverables
 
-The capstone was completed collaboratively, with responsibilities distributed across financial analysis, dashboard development, documentation and presentation.
+| File | Description |
+|---|---|
+| [Excel Workbook](Aarav_Finance.xlsx.xlsx) | Financial calculations, benchmarking and scenario analysis |
+| [Power BI Dashboard](Aarav_peer_dashboard.pbix.zip) | Interactive business intelligence report |
+| [Presentation](AaravFoods_Presentation.pptx.pptx) | Executive summary and analytical findings |
 
-Aditi Sharma
+## Data Scope & Limitations
 
-Power BI Dashboard Development & GitHub Repository Management
+The analysis is based on the supplied capstone dataset. Expansion projections and financing scenarios represent hypothetical business outcomes rather than realised financial results.
 
-* Developed the Power BI dashboard using financial measures prepared through the team’s Excel analysis.
-* Created KPI cards for operating profit margin, ROCE, ROE and CCC.
-* Implemented company-level filtering through a slicer.
-* Developed peer-comparison visuals for net margin, ROE versus ROCE and non-operating profit share.
-* Identified financial insights through dashboard visualisation, including the Ruchi Dairy profitability comparison.
-* Organised the team’s deliverables into a centralised public GitHub repository.
-* Managed project documentation and the final repository structure.
+## Conclusion
 
-Other team members contributed to the financial analysis, project documentation and final presentation.
+The project demonstrates how financial benchmarking, business intelligence and scenario analysis can support strategic decision-making.
 
-10. Project Deliverables
-
-The repository contains the following project files:
-
-File	Description
-README.md	Project documentation
-Aarav_Finance.xlsx.xlsx	Financial analysis and Excel calculations
-Aarav_peer_dashboard.pbix.zip	Power BI dashboard archive
-AaravFoods_Presentation.pptx.pptx	Final capstone presentation
-
-11. Future Improvements
-
-Potential improvements to the dashboard and analysis include:
-
-* Adding a CCC-by-company column chart.
-* Adding a company comparison matrix with conditional formatting to highlight CCC above 35 days and ROCE below 10%.
-* Incorporating additional financial periods for trend analysis.
-* Developing a more detailed expansion monitoring dashboard.
-* Automating data refreshes for periodic financial reviews.
-
-12. Conclusion
-
-This capstone demonstrates how financial analysis, peer benchmarking and business intelligence tools can be combined to support strategic business decisions.
-
-By translating financial data into comparable metrics and interactive visualisations, the project provides a structured approach to evaluating financial performance, identifying potential risks and supporting expansion-related decision-making.
-
-⸻
-
-Project Type: Business Analytics | Financial Analysis | Financial Benchmarking | Business Intelligence
-
-Tools: Microsoft Excel | Microsoft Power BI | GitHub
-
-Repository: Aarav Foods Financial Analysis & Expansion Feasibility Capstone
+By evaluating profitability, capital efficiency, working capital and expansion feasibility, the analysis provides a structured framework for identifying business risks, operational improvement opportunities and sustainable growth strategies.
